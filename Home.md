@@ -1,5 +1,4 @@
 Welcome to the Z80MBC2WiFiTerm wiki!
-
-![Screenshot](https://github.com/DADcom/Z80MBC2WiFiTerm/blob/master/images/screenshot2.png)
+![Startrek gif](https://github.com/DADcom/Z80MBC2WiFiTerm/blob/master/images/InstantGif_2020.06.13-17.22.gif)
 
 ![ESP8266](https://github.com/DADcom/Z80MBC2WiFiTerm/blob/master/images/esp8266.jpg)
